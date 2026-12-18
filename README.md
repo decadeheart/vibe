@@ -1,20 +1,20 @@
 # Vibe Coding 作品集
 
-[浏览作品集](https://decadeheart.github.io/vibe/) · [家庭 KTV 演示](https://decadeheart.github.io/vibe/ktv/) · [宠物时光机介绍](https://decadeheart.github.io/pet/) · [食标通样例](https://decadeheart.github.io/vibe/ocr/) · [AI4Network 主站介绍](https://decadeheart.github.io/vibe/hub/)
+[浏览作品集](https://decadeheart.github.io/vibe/) · [宠物时光机介绍](https://decadeheart.github.io/pet/) · [家庭 KTV 演示](https://decadeheart.github.io/vibe/ktv/) · [食标通样例](https://decadeheart.github.io/vibe/ocr/) · [AI4Network 主站介绍](https://decadeheart.github.io/vibe/hub/)
 
-![家庭 KTV、宠物时光机、食标通与 AI4Network 科研主站](cover.jpg)
+![宠物时光机、家庭 KTV、食标通与 AI4Network 科研主站](cover.jpg)
 
-从客厅里的 KTV 到科研主站，这是我和 Codex 一起做的四个网页。
+从宠物时光机到科研主站，这是我和 Codex 一起做的四个网页。
+
+## 遇见你之前 · 宠物时光机
+
+用照片想象猫狗的童年。[介绍页](https://decadeheart.github.io/pet/) 可以切换月龄，观看 5 秒 AI 短片。[介绍页源码](https://github.com/decadeheart/pet) 按 MIT 许可开源，生成服务、模型和部署配置不在开源范围内。
 
 ## 大猿的小屋 · 家庭 KTV
 
 家里已经有音箱和电视，能不能用手机放伴奏，让朋友们自己点歌？[home-ktv](https://github.com/decadeheart/home-ktv) 用安卓手机播放伴奏，电脑通过 ADB 读取播放进度，歌词显示在大屏上。完整项目按 MIT 许可开源。
 
 本仓库的 [无声演示](https://decadeheart.github.io/vibe/ktv/) 有三段专门写给演示的示例歌词。试着拖动进度、切歌，或送一朵花。演示只用浏览器内的计时器，不向真实房间发送操作，也不需要登录。实际房间在 [AI4Network](https://www.ai4network.xyz/ktv/)，播放依赖已连接的设备。
-
-## 遇见你之前 · 宠物时光机
-
-用照片想象猫狗的童年。[介绍页](https://decadeheart.github.io/pet/) 可以切换月龄，观看 5 秒 AI 短片。[介绍页源码](https://github.com/decadeheart/pet) 按 MIT 许可开源，生成服务、模型和部署配置不在开源范围内。
 
 ## 食标通 · 日本食品标签助手
 

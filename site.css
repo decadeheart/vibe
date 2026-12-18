@@ -34,6 +34,7 @@ h1{font:800 clamp(42px,4.6vw,64px)/1.26 var(--song);letter-spacing:-.025em}
 h1 i{color:var(--accent);font:italic 800 1.13em/.95 Playfair,Georgia,serif;letter-spacing:-.04em;margin-right:.1em}
 .heading p{color:var(--sub);margin-top:16px;font-size:17px;letter-spacing:.02em}
 .heading a{color:#5f459d;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#baacd6}
+.heading .pet{color:#a4381e;text-decoration-color:#eaba9c;font-weight:600}
 .collection .wrap{width:min(93%,1450px)}
 .projects{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(17px,1.5vw,25px)}
 article{display:flex;flex-direction:column;border-radius:23px;background:#fffdf8;border:1px solid #ded8cc;box-shadow:0 6px 19px #462c1608,0 2px 3px #41220903}
@@ -71,7 +72,7 @@ small{font:500 14px/1.2 -apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-
 .links{margin-top:auto;border-top:1px dashed var(--line);padding-top:13px;gap:8px;font-size:15px;font-weight:600}
 .open{color:var(--accent)}
 .open span{font-size:21px;line-height:1}
-article:first-child .open{color:#196249}
+.stereo + .copy .open{color:#196249}
 .repo{color:var(--sub);font-size:14px}
 main.wrap{margin-bottom:55px}
 footer.bar{border-top:1px solid var(--line);color:var(--sub);height:82px;font-size:13px;margin-top:auto}
@@ -135,6 +136,11 @@ footer.bar{border-top:1px solid var(--line);color:var(--sub);height:82px;font-si
   .copy p{font-size:14px}
   .index,.ai{font-size:9px}
   h2{font-size:23px}
+}
+@media(max-width:740px) and (max-height:700px){
+  .collection header{height:58px}
+  .heading{padding:18px 0}
+  .heading p{margin-top:6px}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important}
