@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>食标通 · 日本食品标签助手</title>
+  <meta name="theme-color" content="#f4f8fc">
+  <meta name="description" content="拿一盒牛奶做例子，切换日文和中文，试读日本食品包装上的配料、容量和保存方法。查看样例不需要上传图片。">
+  <link rel="canonical" href="https://decadeheart.github.io/vibe/ocr/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="食标通 · 日本食品标签助手">
+  <meta property="og:description" content="切换日文原文和中文翻译，试读一张牛奶标签。静态样例无需登录，不占用识别次数。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://decadeheart.github.io/vibe/ocr/">
+  <meta property="og:image" content="https://decadeheart.github.io/vibe/ocr/cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="食标通的牛乳纸盒插画与日文食品标签样例">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="label.css">
+  <script defer src="../share.js"></script>
+</head>
+<body>
+  <header class="bar wrap">
+    <a class="logo" href="../" aria-label="食标通，返回作品集">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M4 11V7q0-3 3-3h4m10 0h4q3 0 3 3v4M4 21v4q0 3 3 3h4m10 0h4q3 0 3-3v-4M3 16h26"/>
+        <path d="M11 10h10m-10 12h6" opacity=".65"/>
+      </svg>食标通
+    </a>
+    <nav aria-label="导航">
+      <a href="../">全部作品</a>
+      <button id="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.8m2.3 5.7a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.8-1.8"/></svg>复制链接</button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-label="食标通介绍">
+      <div class="intro">
+        <p class="kicker">日本食品标签助手</p>
+        <h1>看懂日文<br><span>食品标签</span></h1>
+        <p class="description">日本牛奶盒上的「生乳」是什么意思？<br>切换语言，看配料、容量和保存方法。</p>
+      </div>
+      <div class="example" id="example" role="group" aria-label="牛奶标签样例，切换显示语言">
+        <input type="radio" id="ja" name="language" value="ja" checked>
+        <input type="radio" id="zh" name="language" value="zh">
+        <div class="switch">
+          <label for="ja">日文原文</label><label for="zh">中文翻译</label>
+        </div>
+        <div class="slip">
+          <svg class="milk" viewBox="74 6 210 245" aria-hidden="true"><use href="../assets/label.svg#carton"/></svg>
+          <div class="japanese" lang="ja">
+            <h2>牛乳</h2>
+            <dl>
+              <div><dt>原材料名</dt><dd>生乳（国産）</dd></div>
+              <div><dt>内容量</dt><dd>1,000 mL</dd></div>
+              <div><dt>賞味期限</dt><dd>上部に記載</dd></div>
+              <div><dt>保存方法</dt><dd>要冷蔵</dd></div>
+            </dl>
+          </div>
+          <div class="chinese">
+            <h2>牛奶</h2>
+            <dl>
+              <div><dt>配料</dt><dd>生牛乳（日本产）</dd></div>
+              <div><dt>净含量</dt><dd>1,000 mL</dd></div>
+              <div><dt>赏味期限</dt><dd>见包装顶部</dd></div>
+              <div><dt>保存方法</dt><dd>需冷藏</dd></div>
+            </dl>
+          </div>
+          <p class="stamp"><span aria-hidden="true"></span>虚构样例</p>
+        </div>
+        <p class="caption">静态样例 · 不上传图片，不消耗识别次数</p>
+      </div>
+      <div class="actions">
+        <a href="https://ocr.ai4network.xyz/" class="enter" target="_blank" rel="noopener noreferrer">打开食标通 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        <a href="#guide">使用说明 ↓</a>
+        <p>免费账户每天 1 次，日本时间零点更新。登录不可用时仅展示示例。</p>
+      </div>
+    </section>
+    <section class="guide" id="guide" aria-labelledby="guide-title">
+      <div>
+        <p class="kicker">使用说明</p>
+        <h2 id="guide-title">想看自己的包装？</h2>
+        <p>打开食标通，登录后拍下包装背面，尽量让配料表和营养成分表清晰入镜。识别结果可能有误，请对照原包装确认。</p>
+      </div>
+      <div class="answers">
+        <details>
+          <summary>每天能用几次？</summary>
+          <p>每个免费账户每天可提交 1 次，按日本时间零点更新。照片通过检查并提交给模型就会计次，请先确认文字清晰。这里的样例可以反复查看，无需登录。</p>
+        </details>
+        <details>
+          <summary>照片会发到哪里？</summary>
+          <p>介绍页不接收照片。你在食标通网站提交的图片会交给第三方视觉模型服务商处理。请避开人物、地址和其他私人信息。<a href="https://ocr.ai4network.xyz/privacy" target="_blank" rel="noopener noreferrer">查看隐私政策 ↗</a></p>
+        </details>
+        <details>
+          <summary>识别服务暂时不可用怎么办？</summary>
+          <p>可以先<a href="#example">查看标签样例</a>，熟悉包装上的常用词，稍后再试。这个样例不依赖识别服务。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="bar wrap">
+    <a href="../">← 全部作品</a>
+    <a href="../ktv/">下一个作品 · 大猿的小屋 →</a>
+  </footer>
+  <p id="message" role="status"></p>
+</body>
+</html>

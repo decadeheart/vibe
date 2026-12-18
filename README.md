@@ -1,10 +1,10 @@
 # Vibe Coding 作品集
 
-[浏览作品集](https://decadeheart.github.io/vibe/) · [家庭 KTV 演示](https://decadeheart.github.io/vibe/ktv/) · [宠物时光机介绍](https://decadeheart.github.io/pet/)
+[浏览作品集](https://decadeheart.github.io/vibe/) · [家庭 KTV 演示](https://decadeheart.github.io/vibe/ktv/) · [宠物时光机介绍](https://decadeheart.github.io/pet/) · [食标通样例](https://decadeheart.github.io/vibe/ocr/)
 
-![家庭 KTV 和宠物时光机](cover.jpg)
+![家庭 KTV、宠物时光机和食标通](cover.jpg)
 
-这是我和 Codex 一起做的两个小项目。
+这是我和 Codex 一起做的三个生活小项目。
 
 ## 大猿的小屋 · 家庭 KTV
 
@@ -16,9 +16,15 @@
 
 用照片想象猫狗的童年。[介绍页](https://decadeheart.github.io/pet/) 可以切换月龄，观看 5 秒 AI 短片。[介绍页源码](https://github.com/decadeheart/pet) 按 MIT 许可开源，生成服务、模型和部署配置不在开源范围内。
 
+## 食标通 · 日本食品标签助手
+
+[中日对照样例](https://decadeheart.github.io/vibe/ocr/) 用一盒虚构的牛奶展示常见的日文标签。切换语言只改变页面显示，不会上传图片、调用识别接口或消耗次数。
+
+识别自己的包装照片需要打开独立的[食标通网站](https://ocr.ai4network.xyz/)并登录。免费账户每天可识别 1 次，日本时间零点更新。服务暂时不可用时，仍可查看介绍页中的样例。本仓库只包含静态介绍和样例，不包含食标通服务代码。
+
 ## 本地预览
 
-在本仓库根目录执行以下命令，在浏览器访问 [本地首页](http://127.0.0.1:8080/) 或 [本地歌词演示](http://127.0.0.1:8080/ktv/)。
+在本仓库根目录执行以下命令，在浏览器访问 [本地首页](http://127.0.0.1:8080/)、[本地歌词演示](http://127.0.0.1:8080/ktv/) 或 [本地标签样例](http://127.0.0.1:8080/ocr/)。
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1
