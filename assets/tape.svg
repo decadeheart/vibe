@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460">
+  <defs>
+    <linearGradient id="base" x2=".26" y2="1">
+      <stop stop-color="#495451"/><stop offset=".24" stop-color="#232f2c"/><stop offset="1" stop-color="#101817"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".8" y2="1"><stop stop-color="#fffbe7"/><stop offset="1" stop-color="#e8e2ce"/></linearGradient>
+    <pattern id="ribs" width="4" height="6" patternUnits="userSpaceOnUse"><path stroke="#acb3a8" stroke-opacity=".17" d="M0 1h4"/></pattern>
+    <pattern id="ticks" width="16" height="14" patternUnits="userSpaceOnUse"><path d="M1 1v9" stroke="#ddd9b7" stroke-width="2"/></pattern>
+    <g id="screw"><circle r="10" fill="#0c1414"/><circle r="7" fill="#a1a39a"/><path d="M-5 0H5M0-5V5" stroke="#303939" stroke-width="3"/></g>
+    <g id="wheel">
+      <circle r="52" fill="#151b19"/><circle r="46" fill="#faf7df"/><circle r="34" stroke-width="8" stroke-dasharray="9 26.6" stroke="#162722" fill="#162722"/>
+      <path d="M0 -37V-27M0 37V27M-32-18l9 5m55 5-9 5M-32 18l9-5m55-31-9 5" stroke="#faf7df" stroke-width="10"/>
+    </g>
+    <clipPath id="cut"><rect x="291" y="170" width="138" height="63" rx="12"/></clipPath>
+  </defs>
+  <rect x="4" y="12" width="712" height="443" rx="29" fill="#0a1614"/>
+  <rect x="5" y="4" width="710" height="441" rx="28" fill="url(#base)" stroke="#131f1c" stroke-width="6"/>
+  <rect x="10" y="10" width="700" height="430" rx="24" fill="url(#ribs)" stroke="#69746e" stroke-width="2"/>
+  <rect x="37" y="34" width="646" height="306" rx="28" fill="url(#paper)" stroke="#141c19" stroke-width="7"/>
+  <g fill="#182923" font-family="Arial,sans-serif" font-weight="900">
+    <rect x="65" y="60" width="59" height="59" rx="8"/><text x="94" y="106" fill="#fffbe7" font-size="46" text-anchor="middle">A</text>
+    <text x="151" y="111" letter-spacing="-2" font-style="italic" font-size="60">HOME KTV</text>
+    <path stroke="#182923" stroke-width="3" d="M147 121H652"/>
+    <text x="652" y="104" font-size="34" text-anchor="end">C-60</text>
+  </g>
+  <path d="M41 142h638v59H41z" fill="#ec7045"/>
+  <path d="M41 201h638v33H41z" fill="#ffd26f"/>
+  <path d="M41 234h638v33H41z" fill="#6ec7a1"/>
+  <rect x="141" y="129" width="438" height="148" rx="74" fill="#192320" stroke="#ebe8d6" stroke-width="5"/>
+  <rect x="153" y="141" width="414" height="124" rx="62" fill="#303c36" stroke="#4c574f" stroke-width="3"/>
+  <g clip-path="url(#cut)">
+    <path d="M290 169h140v65H290z" fill="#96ad99"/>
+    <circle cx="214" cy="201" r="143" fill="#412c22" stroke="#251918" stroke-width="7"/><circle cx="504" cy="201" r="88" fill="#412c22" stroke="#251918" stroke-width="7"/>
+    <path d="M291 180h138v14H291z" fill="url(#ticks)"/>
+  </g>
+  <use href="#wheel" x="217" y="203"/><use href="#wheel" x="503" y="203"/>
+  <g fill="#273734" font-family="monospace" font-size="21" font-weight="bold">
+    <text x="68" y="313" letter-spacing="3">STEREO</text><text x="652" y="313" text-anchor="end">TYPE I  •  NORMAL</text>
+    <path d="M180 304h228l-8-6v12l8-6" stroke="#273734" stroke-width="3"/>
+  </g>
+  <path d="M115 446l30-82q3-9 12-9h406q9 0 12 9l30 82Z" fill="#212e2a" stroke="#090f0e" stroke-width="5"/>
+  <g fill="#0e1815" stroke="#57605a" stroke-width="3">
+    <circle cx="183" cy="414" r="17"/><circle cx="537" cy="414" r="17"/>
+    <rect x="238" y="386" width="39" height="30" rx="6"/><rect x="443" y="386" width="39" height="30" rx="6"/>
+  </g>
+  <use href="#screw" x="27" y="26"/><use href="#screw" x="693" y="26"/>
+  <use href="#screw" x="27" y="422"/><use href="#screw" x="693" y="422"/><use href="#screw" x="360" y="390"/>
+</svg>

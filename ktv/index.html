@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>大猿的小屋 · 开源家庭 KTV</title>
+  <meta name="theme-color" content="#101b18">
+  <meta name="description" content="用安卓手机放伴奏，电脑把歌词同步到电视。体验切歌和送花，看看怎么在家搭一套开源 KTV。">
+  <link rel="canonical" href="https://decadeheart.github.io/vibe/ktv/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="大猿的小屋 · 开源家庭 KTV">
+  <meta property="og:description" content="用安卓手机放伴奏，电脑把歌词同步到电视。体验切歌和送花，看看怎么在家搭一套开源 KTV。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://decadeheart.github.io/vibe/ktv/">
+  <meta property="og:image" content="https://decadeheart.github.io/vibe/ktv/cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="家庭 KTV 无声歌词演示">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../share.js"></script>
+  <link rel="stylesheet" href="player.css">
+  <script defer src="player.js"></script>
+</head>
+<body class="ktv">
+<header class="bar wrap">
+  <a class="room" href="../" aria-label="大猿的小屋，返回作品集">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 20v-8m8 15V5m8 19V8m8 12v-8"/></svg>大猿的小屋
+  </a>
+  <nav aria-label="导航">
+    <a href="../">全部作品</a>
+    <button id="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.8m2.3 5.7a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.8-1.8"/></svg>复制链接</button>
+    <a class="source" href="https://github.com/decadeheart/home-ktv">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero" aria-label="大猿的小屋">
+    <div class="intro">
+      <p class="kicker">HOME KTV <b>／</b> MIT 开源</p>
+      <h1>把客厅变成<br><em>家庭 KTV</em></h1>
+      <p class="description">手机连着音箱放伴奏，歌词跟着进度上大屏。朋友们各自打开网页，想唱什么就点什么。</p>
+    </div>
+    <section class="screen" aria-label="本地无声歌词演示">
+      <div class="sky">
+        <div class="track">
+          <span id="title">窗外的星光</span>
+          <span class="mode"><i></i> 无声演示</span>
+        </div>
+        <div class="lyrics" aria-live="off">
+          <p id="previous">把沙发推到一旁</p>
+          <p id="active">今晚客厅就是舞台</p>
+          <p id="next">一人一句唱到天亮</p>
+        </div>
+        <span id="bloom" role="status"></span>
+      </div>
+      <div id="console" hidden>
+        <div class="timeline">
+          <span id="elapsed">00:04</span>
+          <input id="seek" type="range" min="0" max="24" value="4" step="0.1" aria-label="调整演示进度">
+          <span id="total">00:24</span>
+        </div>
+        <div class="controls">
+          <button id="toggle" aria-label="播放演示">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="start" d="M7 4v16l13-8Z"/><path class="pause" d="M7 5h3v14H7zm7 0h3v14h-3z"/></svg>
+          </button>
+          <button id="skip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 10 7-10 7zm14 0v14"/></svg>切歌
+          </button>
+          <button id="flower">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7a3 3 0 1 1 6 0 3 3 0 1 1 3 5 3 3 0 1 1-3 5 3 3 0 1 1-6 0 3 3 0 1 1-3-5 3 3 0 1 1 3-5Z"/><circle cx="12" cy="12" r="2.5"/></svg>送花
+          </button>
+        </div>
+      </div>
+      <noscript><p>开启 JavaScript 即可体验无声演示。</p></noscript>
+    </section>
+    <div class="actions">
+      <a href="https://www.ai4network.xyz/ktv/" target="_blank" rel="noopener noreferrer" class="enter">打开大猿的小屋 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      <a href="#setup">怎么搭建 ↓</a>
+    </div>
+  </section>
+  <section class="setup" id="setup">
+    <div class="about">
+      <p class="kicker">SETUP <b>／</b> 搭建手记</p>
+      <h2>一首歌怎么到大屏上？</h2>
+      <p>我和 Codex 做这个项目时，想把手机留给伴奏，让大家抬头就能看见歌词。电脑只读取播放状态，网页不录音，也不播放伴奏。</p>
+      <a href="https://github.com/decadeheart/home-ktv#在自己电脑上跑起来">查看 GitHub 搭建指南 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    </div>
+    <ol>
+      <li><span>01</span><div><h3>安卓手机放伴奏</h3><p>用网易云音乐「随心唱」，蓝牙连接带麦克风的音箱。目前播放端只支持安卓手机。</p></div></li>
+      <li><span>02</span><div><h3>电脑同步进度</h3><p>手机和电脑连同一个 Wi-Fi，电脑通过 ADB 无线调试读取歌名和进度，再匹配歌词。</p></div></li>
+      <li><span>03</span><div><h3>电视或投影看歌词</h3><p>用 HDMI 接上电脑，浏览器按 F 进入全屏。歌词快了或慢了，可以用左右方向键微调。</p></div></li>
+    </ol>
+  </section>
+  <section class="info" aria-label="聚会功能">
+    <details>
+      <summary>打开网页，为什么没有音乐？</summary>
+      <p>上方是本地无声演示，用的是示例歌词，切歌和送花都只在当前页面生效。打开大猿的小屋后，实际伴奏从房主的手机播放，网页负责显示歌词和静音背景。房主的设备未连接时会显示等待状态。</p>
+    </details>
+    <details>
+      <summary>朋友们怎么一起点歌？</summary>
+      <p>本地模式无需登录。部署成共享房间后，大家可以直接查看歌词和歌单，按页面提示登录 Google 账号再点歌、送花或发祝福。队列会自动接唱，轮到下一位时，大屏会提示准备接麦。</p>
+      <a href="https://www.ai4network.xyz/ktv/privacy.html">查看账号与记录说明 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    </details>
+    <details>
+      <summary>深夜 Bar 是什么？</summary>
+      <p>给家庭聚会做的小酒单。朋友可以翻配方、转转盘选一杯，登录后把选择发给家里的吧台。这里没有付款环节。</p>
+      <a href="https://www.ai4network.xyz/ktv/bar/">看看深夜 Bar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    </details>
+  </section>
+</main>
+<footer class="bar wrap">
+  <a href="../">← 全部作品</a>
+  <a href="https://decadeheart.github.io/pet/">下一个作品 · 遇见你之前 →</a>
+</footer>
+<p id="message" role="status"></p>
+</body>
+</html>
