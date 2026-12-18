@@ -73,6 +73,12 @@ small{font:500 14px/1.2 -apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-
 .open{color:var(--accent)}
 .open span{font-size:21px;line-height:1}
 .stereo + .copy .open{color:#196249}
+.memory + .copy .links a{gap:4px;white-space:nowrap}
+.memory + .copy .links svg{width:1em;height:1em}
+.memory + .copy .demo{color:#a4381e}
+@media(max-width:370px),(min-width:1240px) and (max-width:1340px){
+  .memory + .copy .links{font-size:13px;gap:4px}
+}
 .repo{color:var(--sub);font-size:14px}
 main.wrap{margin-bottom:55px}
 footer.bar{border-top:1px solid var(--line);color:var(--sub);height:82px;font-size:13px;margin-top:auto}

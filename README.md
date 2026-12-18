@@ -8,7 +8,11 @@
 
 ## 遇见你之前 · 宠物时光机
 
-用照片想象猫狗的童年。[介绍页](https://decadeheart.github.io/pet/) 可以切换月龄，观看 5 秒 AI 短片。[介绍页源码](https://github.com/decadeheart/pet) 按 MIT 许可开源，生成服务、模型和部署配置不在开源范围内。
+[项目源码](https://github.com/decadeheart/Pet-Time-Machine) · [在线 Demo](https://www.ai4network.xyz/pet/) · [猫狗样片与项目手记](https://decadeheart.github.io/pet/)
+
+用一张照片生成猫狗的 AI 幼年照或舞蹈视频。在线 Demo 支持 5 秒舞蹈短片，有次数限制，等待时可能展示广告。Windows 本地完整版支持 1–300 秒，模型安装完成后可离线运行。
+
+本地版原创代码采用 Apache-2.0 许可，模型与样片另见[使用说明](https://github.com/decadeheart/Pet-Time-Machine/blob/main/THIRD_PARTY.md)。静态介绍页的代码单独采用 MIT 许可。
 
 ## 大猿的小屋 · 家庭 KTV
 
