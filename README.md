@@ -1,10 +1,10 @@
 # Vibe Coding 作品集
 
-[浏览作品集](https://decadeheart.github.io/vibe/) · [家庭 KTV 演示](https://decadeheart.github.io/vibe/ktv/) · [宠物时光机介绍](https://decadeheart.github.io/pet/) · [食标通样例](https://decadeheart.github.io/vibe/ocr/)
+[浏览作品集](https://decadeheart.github.io/vibe/) · [家庭 KTV 演示](https://decadeheart.github.io/vibe/ktv/) · [宠物时光机介绍](https://decadeheart.github.io/pet/) · [食标通样例](https://decadeheart.github.io/vibe/ocr/) · [AI4Network 主站介绍](https://decadeheart.github.io/vibe/hub/)
 
-![家庭 KTV、宠物时光机和食标通](cover.jpg)
+![家庭 KTV、宠物时光机、食标通与 AI4Network 科研主站](cover.jpg)
 
-这是我和 Codex 一起做的三个生活小项目。
+从客厅里的 KTV 到科研主站，这是我和 Codex 一起做的四个网页。
 
 ## 大猿的小屋 · 家庭 KTV
 
@@ -22,9 +22,15 @@
 
 识别自己的包装照片需要打开独立的[食标通网站](https://ocr.ai4network.xyz/)并登录。免费账户每天可识别 1 次，日本时间零点更新。服务暂时不可用时，仍可查看介绍页中的样例。本仓库只包含静态介绍和样例，不包含食标通服务代码。
 
+## AI4Network · 科研主站
+
+[AI Research Hub](https://www.ai4network.xyz/) 把 AI 资讯、论文和科研资源放在一个可按类别和关键词筛选的目录里。我也在这里写文献管理笔记，整理自己做的工具和社区里的 Vibe Coding 案例。
+
+[主站介绍页](https://decadeheart.github.io/vibe/hub/) 提供四个公开栏目的直达链接。这个仓库只包含静态介绍页，不包含主站的源代码、聚合内容或部署配置。
+
 ## 本地预览
 
-在本仓库根目录执行以下命令，在浏览器访问 [本地首页](http://127.0.0.1:8080/)、[本地歌词演示](http://127.0.0.1:8080/ktv/) 或 [本地标签样例](http://127.0.0.1:8080/ocr/)。
+在本仓库根目录执行以下命令，在浏览器访问 [本地首页](http://127.0.0.1:8080/)、[本地歌词演示](http://127.0.0.1:8080/ktv/)、[本地标签样例](http://127.0.0.1:8080/ocr/) 或 [本地主站介绍](http://127.0.0.1:8080/hub/)。
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1

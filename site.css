@@ -33,8 +33,9 @@ nav{gap:26px}
 h1{font:800 clamp(42px,4.6vw,64px)/1.26 var(--song);letter-spacing:-.025em}
 h1 i{color:var(--accent);font:italic 800 1.13em/.95 Playfair,Georgia,serif;letter-spacing:-.04em;margin-right:.1em}
 .heading p{color:var(--sub);margin-top:16px;font-size:17px;letter-spacing:.02em}
-.collection .wrap{width:min(91%,1230px)}
-.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,28px)}
+.heading a{color:#5f459d;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#baacd6}
+.collection .wrap{width:min(93%,1450px)}
+.projects{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(17px,1.5vw,25px)}
 article{display:flex;flex-direction:column;border-radius:23px;background:#fffdf8;border:1px solid #ded8cc;box-shadow:0 6px 19px #462c1608,0 2px 3px #41220903}
 .cover{display:grid;place-items:center;position:relative;isolation:isolate;aspect-ratio:1.94;border-radius:22px 22px 0 0;overflow:hidden}
 .cover::before,.cover::after{content:"";position:absolute;inset:0;pointer-events:none}
@@ -56,7 +57,12 @@ article{display:flex;flex-direction:column;border-radius:23px;background:#fffdf8
 .younger::before{background:#eaa67ecc;transform:rotate(4deg)}
 .snapshot img{display:block;width:100%;height:auto}
 .label{background:#c9e5fa;color:#315587}
-.label::before{background:url(assets/label.svg) center/cover;transition:transform .3s}
+.label::before,.hub::before{background-position:center;background-size:cover;transition:transform .3s}
+.label::before{background-image:url(assets/label.svg)}
+.hub{background:#dfd7f4;color:#493679}
+.hub::before{background-image:url(assets/hub.svg)}
+.hub + .copy h2 a{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+.hub + .copy .open{color:#6346a9}
 .label + .copy .open{color:#23569d}
 .copy{padding:24px 24px 17px;display:flex;flex-direction:column;flex:1}
 h2{font:800 27px/1.4 var(--song);gap:14px}
@@ -76,9 +82,9 @@ footer.bar{border-top:1px solid var(--line);color:var(--sub);height:82px;font-si
   article:has(.open:hover) .tape,.cover:hover .tape{transform:rotate(-4deg) scale(1.05)}
   article:has(.open:hover) .older,.cover:hover .older{transform:rotate(-12deg) translateX(-3%)}
   article:has(.open:hover) .younger,.cover:hover .younger{transform:rotate(12deg) translateX(3%)}
-  article:has(.open:hover) .label::before,.label:hover::before{transform:scale(1.055)}
+  article:has(.open:hover) :is(.label,.hub)::before,:is(.label,.hub):hover::before{transform:scale(1.055)}
 }
-@media(min-width:951px) and (max-width:1150px){
+@media(min-width:1240px) and (max-width:1499px){
   .copy{padding:20px 17px 12px}
   .copy p{font-size:15px}
   .index,.ai{font-size:10px}
@@ -86,6 +92,10 @@ footer.bar{border-top:1px solid var(--line);color:var(--sub);height:82px;font-si
   small{font-size:13px;padding-left:10px}
   .repo{font-size:13px}
   .links{font-size:14px}
+}
+@media(min-width:741px) and (max-width:1239px){
+  .collection .wrap{width:min(91%,990px)}
+  .projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 }
 @media(max-width:950px){
   .wrap{width:92%}
@@ -95,15 +105,6 @@ footer.bar{border-top:1px solid var(--line);color:var(--sub);height:82px;font-si
   small{padding-left:12px;font-size:13px}
   .index,.ai{font-size:10px}
   .copy p{font-size:15px}
-}
-@media(min-width:741px) and (max-width:950px){
-  .projects{grid-template-columns:1fr}
-  article{display:grid;grid-template-columns:46% 54%}
-  .cover{height:100%;aspect-ratio:auto;border-radius:22px 0 0 22px}
-  .memory .snapshot{top:50%;translate:0 -50%}
-  .copy p{margin:7px 0 11px;line-height:1.7}
-  .copy{padding:17px 22px 10px}
-  .links{padding-top:6px}
 }
 @media(max-width:740px){
   .wrap,.collection .wrap{width:min(90%,525px)}
@@ -115,7 +116,8 @@ footer.bar{border-top:1px solid var(--line);color:var(--sub);height:82px;font-si
   .bar .source{min-height:34px;padding:0 12px;font-size:13px}
   .heading{padding:34px 0 28px}
   h1{font-size:min(8.55vw,45px)}
-  .heading p{font-size:clamp(12px,3.45vw,16px);margin:12px auto 0;letter-spacing:0;text-wrap:balance}
+  .heading p{font-size:clamp(14px,3.8vw,16px);max-width:21em;margin:12px auto 0;letter-spacing:0;text-wrap:balance}
+  .heading span{display:block}
   .projects{grid-template-columns:1fr;gap:24px}
   .copy p{margin:9px 0 16px}
   .links{padding-top:8px;font-size:14px}
@@ -133,7 +135,6 @@ footer.bar{border-top:1px solid var(--line);color:var(--sub);height:82px;font-si
   .copy p{font-size:14px}
   .index,.ai{font-size:9px}
   h2{font-size:23px}
-  .heading p{font-size:3.5vw}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important}

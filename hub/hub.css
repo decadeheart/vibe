@@ -1,0 +1,75 @@
+:root{
+  --ink:#29213f;
+  --sub:#5e5671;
+  --accent:#6243aa;
+  --line:#dbd5e1;
+  scroll-behavior:smooth;
+}
+body{background:radial-gradient(ellipse 44% 42% at 73% 27%,#ece3fa,transparent),linear-gradient(154deg,#faf8f5,#f9f6fc)}
+.logo{font:700 23px/1 Georgia,serif;letter-spacing:-.04em}
+.logo svg{width:34px;height:34px;color:var(--accent);stroke-width:2.2}
+.hero{display:grid;grid-template-columns:45% 49%;gap:6%;align-items:center;padding:clamp(64px,6vw,90px) 0}
+.kicker{display:flex;align-items:center;gap:13px;color:var(--accent);font:700 15px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.13em}
+.kicker::before{content:"";width:38px;height:2px;background:currentColor}
+h1{font:800 clamp(40px,5.05vw,63px)/1.3 "PingFang SC","Microsoft YaHei",sans-serif;margin:13px 0 19px;letter-spacing:-.04em}
+h1 span{display:inline-block;position:relative;color:var(--accent)}
+h1 span::after{content:"";position:absolute;left:-1%;right:-2%;height:.13em;bottom:-.06em;border-top:.07em solid #edac4b;border-radius:50%;transform:rotate(-2deg)}
+.description{max-width:24em;color:var(--sub);font-size:clamp(16px,1.35vw,18px);line-height:1.9;text-wrap:pretty}
+.actions,.actions a{display:flex;align-items:center;gap:12px;font-weight:600}
+.actions{gap:30px;margin-top:29px}
+.actions a{min-height:46px}
+.actions .enter{background:var(--accent);padding:0 30px;min-height:52px;border-radius:99px;color:white;gap:17px;box-shadow:0 6px 14px #44208c17}
+.print{position:relative;isolation:isolate;width:98%;transform:rotate(2.5deg)}
+.print::before{content:"";position:absolute;inset:0;z-index:-1;transform:rotate(-6deg);background:#d3c3ec;border-radius:13px;box-shadow:0 12px 22px #34194915}
+.print img{display:block;width:100%;height:auto;border:.6vw solid #fffdf9;border-radius:13px;box-shadow:0 8px 20px #3b296532}
+.print::after{content:"";position:absolute;left:34%;top:-4%;width:29%;height:11%;background:#f4e7bdc9;transform:rotate(-6deg);box-shadow:1px 2px 1px #634e2911}
+#sections{scroll-margin-top:20px}
+h2{font:700 21px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;gap:20px;letter-spacing:.05em}
+h2::after{content:"";background:var(--line);height:1px;flex:1}
+.directory{margin-top:20px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px 24px}
+.directory a{display:flex;align-items:center;gap:18px;background:#fffdfbc9;border:1px solid var(--line);border-radius:16px;padding:21px 24px;font-size:15px;color:var(--sub)}
+.directory span{text-wrap:balance}
+.directory strong{display:block;font-size:19px;color:var(--ink);line-height:1.5;margin-bottom:3px}
+.directory .symbol{width:48px;height:48px;padding:11px;border-radius:14px;background:#eee8fc;color:#6744ac}
+.directory a:nth-child(2) .symbol{background:#e0f2ec;color:#156852}
+.directory a:nth-child(3) .symbol{background:#ffebdb;color:#9e4e22}
+.directory a:nth-child(4) .symbol{background:#e6edfc;color:#255799}
+.directory svg:last-child{margin-left:auto;align-self:flex-start;margin-top:5px;color:var(--accent);transition:transform .2s}
+@media(hover:hover){
+  .actions .enter:hover{background:#452882;transform:translateY(-2px)}
+  .directory a:hover{background:#fff;border-color:#a090c8;transform:translateY(-2px)}
+  .directory a:hover svg:last-child{transform:translate(2px,-2px)}
+}
+@media(min-width:741px) and (max-width:1050px){
+  .directory{gap:15px}
+  .directory a{padding:18px 15px;gap:12px;font-size:14px}
+  .directory .symbol{width:40px;height:40px;padding:8px}
+  .hero{grid-template-columns:47% 48%;gap:5%}
+}
+@media(max-width:740px){
+  .logo{font-size:20px}
+  .logo svg{width:28px;height:28px}
+  .hero{display:flex;flex-direction:column;text-align:center;padding:36px 0 44px;gap:42px}
+  .kicker{justify-content:center;font-size:13px}
+  .kicker::before,.kicker::after{content:"";width:25px;height:1px;background:currentColor}
+  h1{font-size:min(11.8vw,58px);margin:11px auto 16px}
+  .description{margin-inline:auto;text-align:left;font-size:clamp(15px,3.9vw,17px);line-height:1.85}
+  .actions{justify-content:center;gap:24px;font-size:15px;margin-top:22px}
+  .actions .enter{min-height:47px;padding:0 23px}
+  .print{width:93%}
+  .print img{border-width:6px}
+  h2{font-size:19px}
+  .directory{grid-template-columns:1fr;gap:13px;margin-top:14px}
+  .directory a{padding:16px;gap:13px;font-size:14px}
+  .directory strong{font-size:17px}
+  .directory .symbol{width:41px;height:41px;padding:9px}
+}
+@media(max-width:370px){
+  .logo{font-size:17px}
+  .logo svg{width:23px;height:23px}
+  .bar{font-size:12px}
+  .directory a{gap:10px;padding:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  :root{scroll-behavior:auto}
+}
